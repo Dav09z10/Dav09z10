@@ -137,8 +137,8 @@ Creo en:
 
 ### :zap: Recent Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1](https://github.com/Dav09z10/Dav09z10/pull/1) in [Dav09z10/Dav09z10](https://github.com/Dav09z10/Dav09z10)
-2. 💪 Opened PR [#1](https://github.com/Dav09z10/Dav09z10/pull/1) in [Dav09z10/Dav09z10](https://github.com/Dav09z10/Dav09z10)
+1. 🚀 Published release [v0.1.0](https://github.com/Dav09z10/releaseRepo/releases/tag/v0.1.0) in [Dav09z10/releaseRepo](https://github.com/Dav09z10/releaseRepo)
+2. 🎉 Merged PR [#3](https://github.com/Dav09z10/miCuartoRepo/pull/3) in [Dav09z10/miCuartoRepo](https://github.com/Dav09z10/miCuartoRepo)
 <!--END_SECTION:activity-->
 
 **¡Gracias por visitar mi perfil! Si tienes un proyecto interesante o quieres colaborar, no dudes en contactarme.** 🙌
