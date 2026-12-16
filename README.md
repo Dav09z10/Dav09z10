@@ -1,4 +1,4 @@
-# ¡Hola! Soy Brayan David Hernández Ruiz 👋
+# ¡Hola! Soy Brayan David Hernandez Ruiz 👋
 
 Estudiante de octavo semestre de Ingeniería de Sistemas en la Universidad Antonio José Camacho. Me interesa el desarrollo backend y full-stack, la analítica de datos y la automatización con inteligencia artificial.
 
